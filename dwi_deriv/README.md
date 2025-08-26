@@ -1,6 +1,6 @@
 # Scanner-generated Diffusion MRI derivatives
 
-This single-subject dataset exemplifies the storage of diffusion MRI derivates
+This single-subject dataset exemplifies the storage of diffusion MRI derivatives
 that may be generated on the Siemens XA platform.
 
 Author: Robert E. Smith <robert.smith@florey.edu.au>.
